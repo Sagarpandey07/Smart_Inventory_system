@@ -1,0 +1,6 @@
+@Smart_Inventory_Api_HostAddress = http://localhost:5181
+
+GET {{Smart_Inventory_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
